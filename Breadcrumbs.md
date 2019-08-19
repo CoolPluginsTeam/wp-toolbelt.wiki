@@ -1,0 +1,1 @@
+Display breadcrumbs on your posts, and categories.
