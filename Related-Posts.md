@@ -29,3 +29,19 @@ return 'some-image-size-handle';
 }
 add_filter( 'toolbelt_related_posts_thumbnail_size', 'my_toolbelt_related_posts_thumbnail_size' );
 ```
+
+## toolbelt_related_posts
+
+Use this to stop related posts from being added to the end of the_content. You can then echo the `toolbelt_related_posts_get` function to output related posts wherever you like.
+
+```
+add_filter( 'toolbelt_related_posts', '__return_false' );
+// Add this to your theme files and then call my_related_posts() in your theme.
+function my_related_posts() {
+    if (function_exists( 'toolbelt_related_posts_get'){
+        echo toolbelt_related_posts_get();
+    }
+}
+```
+}
+```
