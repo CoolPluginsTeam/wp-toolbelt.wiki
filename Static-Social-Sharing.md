@@ -7,8 +7,4 @@ This:
 
 # Networks
 
-By default the plugin adds support for Facebook, Twitter, LinkedIn, Whatsapp, and Pinterest. More networks can be added with a filter.
-
-# Filters
-
-## tb_social_networks
+By default the plugin adds support for Facebook, Twitter, LinkedIn, Whatsapp, and Pinterest.
