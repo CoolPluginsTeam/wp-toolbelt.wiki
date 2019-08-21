@@ -43,5 +43,3 @@ function my_related_posts() {
     }
 }
 ```
-}
-```
