@@ -14,7 +14,7 @@ By default 2 posts are displayed.
 
 ```
 function my_toolbelt_related_posts_count() {
-return 4;
+    return 4;
 }
 add_filter( 'toolbelt_related_posts_count', 'my_toolbelt_related_posts_count' );
 ```
@@ -25,7 +25,7 @@ The thumbnail size to use for the featured images. By default the medium image s
 
 ```
 function my_toolbelt_related_posts_thumbnail_size() {
-return 'some-image-size-handle';
+    return 'some-image-size-handle';
 }
 add_filter( 'toolbelt_related_posts_thumbnail_size', 'my_toolbelt_related_posts_thumbnail_size' );
 ```
