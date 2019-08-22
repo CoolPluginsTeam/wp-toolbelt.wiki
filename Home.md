@@ -1,4 +1,4 @@
-Welcome to the **Toolbelt** wiki!
+# Welcome to the **Toolbelt** wiki!
 
 Toolbelt is a multi-purpose plugin that offers lots of different features for enhancing your WordPress blog. The big difference to other plugins of it's type is that it's focused on speed, simplicity, and privacy.
 
