@@ -43,3 +43,14 @@ function my_related_posts() {
     }
 }
 ```
+
+## toolbelt_related_posts_types
+
+Add a custom post type to the list of post types that can display related posts.
+```
+function my_related_posts_type( $types ) {
+	$types['post_type'] = 'post_taxonomy';
+	return $types;
+}
+add_filter( 'toolbelt_related_post_types', 'toolbelt_portfolio_related_posts_type' );
+```
