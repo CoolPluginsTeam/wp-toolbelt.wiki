@@ -1,6 +1,5 @@
 Below are a list of features I would like to or am considering adding:
 
-* Social Icons Menu
 * Markdown block/ parser
 * Form creation block. Send email through formspree?
 * Privacy focused analytics (fathom analytics?)
