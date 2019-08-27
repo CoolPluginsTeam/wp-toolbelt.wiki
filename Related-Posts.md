@@ -47,6 +47,9 @@ function my_related_posts() {
 ## toolbelt_related_posts_types
 
 Add a custom post type to the list of post types that can display related posts.
+
+For this to work we need to know the registered post type, and the related taxonomy that should be used for filtering the posts.
+
 ```
 function my_related_posts_type( $types ) {
 	$types['post_type'] = 'post_taxonomy';
@@ -54,3 +57,5 @@ function my_related_posts_type( $types ) {
 }
 add_filter( 'toolbelt_related_post_types', 'toolbelt_portfolio_related_posts_type' );
 ```
+
+You can see an example of this in action in this very plugin. I [add support for the portfolio post type](https://github.com/BinaryMoon/wp-toolbelt/blob/master/modules/projects/index.php#L151-L164), but only if the post type has been activated.
