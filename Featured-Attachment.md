@@ -1,0 +1,1 @@
+The Featured Attachment module will attempt to populate featured images with post attachments if the current post has no featured image.
