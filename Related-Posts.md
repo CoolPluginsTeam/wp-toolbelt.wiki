@@ -4,9 +4,9 @@ The related posts will be selected randomly from posts in the same categories as
 
 Related posts with images are given priority, since they look nicer :)
 
-# Filters
+## Filters
 
-## toolbelt_related_posts_count
+### toolbelt_related_posts_count
 
 Change how many related posts are displayed.
 
@@ -19,7 +19,7 @@ function my_toolbelt_related_posts_count() {
 add_filter( 'toolbelt_related_posts_count', 'my_toolbelt_related_posts_count' );
 ```
 
-## toolbelt_related_posts_thumbnail_size
+### toolbelt_related_posts_thumbnail_size
 
 The thumbnail size to use for the featured images. By default the medium image size is used.
 
@@ -30,7 +30,7 @@ function my_toolbelt_related_posts_thumbnail_size() {
 add_filter( 'toolbelt_related_posts_thumbnail_size', 'my_toolbelt_related_posts_thumbnail_size' );
 ```
 
-## toolbelt_related_posts
+### toolbelt_related_posts
 
 Use this to stop related posts from being added to the end of the_content. You can then echo the `toolbelt_related_posts_get` function to output related posts wherever you like.
 
@@ -44,7 +44,7 @@ function my_related_posts() {
 }
 ```
 
-## toolbelt_related_posts_types
+### toolbelt_related_posts_types
 
 Add a custom post type to the list of post types that can display related posts.
 
