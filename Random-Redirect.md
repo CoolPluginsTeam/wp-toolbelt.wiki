@@ -1,0 +1,1 @@
+When you add _?random_ to the end of a url the plugin will randomly redirect the user to a different blog post.
