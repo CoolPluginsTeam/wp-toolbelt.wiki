@@ -11,7 +11,7 @@ To keep speed high, Toolbelt only includes code for enabled modules. The breadcr
 
 In addition, by having a setting; themes that add support for breadcrumbs can still disable them whilst using other Toolbelt features.
 
-# Implementation
+## Implementation
 
 To add to a theme I would suggest creating a new template function that looks something like:
 
