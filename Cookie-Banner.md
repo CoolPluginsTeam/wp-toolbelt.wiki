@@ -34,3 +34,34 @@ function my_cookie_banner_message( $message ) {
 }
 add_filter( 'tb_cookie_message', 'my_cookie_banner_message' );
 ```
+
+## Google Analytics Tracking
+
+To add Google Analytics tracking that is GDPR compliant (I am not a lawyer, but I think this is ok), you should do the following.
+
+* Remove any Google Analytics plugins or scripts you are currently using.
+* Enable the Cookie Banner Module.
+* Customize the script below with your own UA id, and then add it to your theme, or a custom plugin.
+
+```
+function my_cookie_script() {
+?>
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push( arguments ); }
+
+var google_analytics = document.createElement( 'script' );
+google_analytics.src = 'https://www.googletagmanager.com/gtag/js?id=UA-XXXX-Y';
+document.head.appendChild( google_analytics );
+
+google_analytics.onload = function() {
+	gtag( 'js', new Date() );
+	gtag( 'config', 'UA-XXXX-Y' );
+};
+
+<?php
+}
+
+add_action( 'toolbelt_cookies_accepted', 'my_cookie_script' );
+```
+
+This script will be executed for anyone who presses the 'accept' button in the cookie banner. It will ignore anybody who does not accept the cookie banner.
