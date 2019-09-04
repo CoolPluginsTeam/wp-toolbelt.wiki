@@ -33,6 +33,20 @@ function my_cookie_banner_message( $message ) {
 add_filter( 'toolbelt_cookie_message', 'my_cookie_banner_message' );
 ```
 
+## Filter: toolbelt_cookie_button_text
+
+With this filter you can change the text used on the accept, decline, and close buttons.
+
+```
+function my_cookie_button_text( $text ) {
+    $text['accept'] = 'Yes please';
+    $text['decline'] = 'Nope';
+    $text['close'] = 'Close';
+    return $text;
+}
+add_filter( 'toolbelt_cookie_button_text', 'my_cookie_button_text' );
+```
+
 ## Google Analytics Tracking
 
 To add Google Analytics tracking that is GDPR compliant (I am not a lawyer, but I think this is ok), you should do the following.
