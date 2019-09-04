@@ -55,7 +55,7 @@ function my_related_posts_type( $types ) {
 	$types['post_type'] = 'post_taxonomy';
 	return $types;
 }
-add_filter( 'toolbelt_related_post_types', 'toolbelt_portfolio_related_posts_type' );
+add_filter( 'toolbelt_related_post_types', 'my_related_posts_type' );
 ```
 
 You can see an example of this in action in this very plugin. I [add support for the portfolio post type](https://github.com/BinaryMoon/wp-toolbelt/blob/master/modules/projects/index.php#L151-L164), but only if the post type has been activated.
