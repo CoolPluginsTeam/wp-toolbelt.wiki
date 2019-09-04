@@ -4,9 +4,11 @@ This will show for visitors until they press the small cross dismissing the bann
 
 If you have setup a privacy policy page in your site settings then the Cookie Banner module will link to it.
 
-## Actions
+## Close, Accept, Decline
 
-### toolbelt_cookies_accepted
+By default the banner displays a close button to close the banner, this simply dismisses the banner. If the `toolbelt_cookies_accepted` action has functions assigned then the buttons will switch automatically to 'accept' and 'decline'.
+
+## Action: toolbelt_cookies_accepted
 
 The `toolbelt_cookies_accepted` action should contain javascript code that will be executed when the cookie banner is accepted. If the banner is not accepted it will be ignored.
 
@@ -19,10 +21,6 @@ console.log( 'cookies accepted' );
 }
 add_action( 'toolbelt_cookies_accepted', 'my_cookies_accepted' );
 ```
-
-## Close, Accept, Decline
-
-By default the banner displays a close button to close the banner, this simply dismisses the banner. If the `toolbelt_cookies_accepted` action has functions assigned then the buttons will switch automatically to 'accept' and 'decline'.
 
 ## Filter: toolbelt_cookie_message
 
