@@ -24,15 +24,15 @@ add_action( 'toolbelt_cookies_accepted', 'my_cookies_accepted' );
 
 By default the banner displays a close button to close the banner, this simply dismisses the banner. If the `toolbelt_cookies_accepted` action has functions assigned then the buttons will switch automatically to 'accept' and 'decline'.
 
-## Filters
+## Filter: toolbelt_cookie_message
 
-You can filter the message with the filter `tb_cookie_message`.
+You can filter the message with the filter `toolbelt_cookie_message`.
 
 ```
 function my_cookie_banner_message( $message ) {
     return 'My site uses cookies!';
 }
-add_filter( 'tb_cookie_message', 'my_cookie_banner_message' );
+add_filter( 'toolbelt_cookie_message', 'my_cookie_banner_message' );
 ```
 
 ## Google Analytics Tracking
