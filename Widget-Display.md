@@ -6,6 +6,7 @@ The display settings uses a custom rules box where you can enter a set of rules 
 * The rules are tested in order. As soon as a rule is positive the checks stop and the widget is displayed.
 * If no rules are true the widget will be hidden.
 * If there are no rules the widget will be displayed.
+* When viewing the site in the customizer hidden widgets will be made transparent.
 
 ## Rule format
 
