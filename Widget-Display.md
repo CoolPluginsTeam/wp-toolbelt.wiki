@@ -10,9 +10,11 @@ The display settings uses a custom rules box where you can enter a set of rules 
 
 ## Rule format
 
-The rules are structured in the format as CSS properties. A name, optionally followed by a colon and then comma separated parameters, ending with a semicolon.
+The rules are structured in the same format as CSS properties. A name, optionally followed by a colon and then comma separated parameters, ending with a semicolon.
 
 If there's a single rule then you don't need the semicolon.
+
+If you want to exclude a property then prefix it with a `-`.
 
 ## Rules
 
@@ -26,3 +28,4 @@ If there's a single rule then you don't need the semicolon.
 * `home` Only display on the homepage.
 * `home; archive` Display on the homepage and archive pages.
 * `postType: post` Display on single posts and post archives. Not pages.
+* `single:-4` Display on single posts but exclude post with id 4.
