@@ -23,6 +23,8 @@ If you want to exclude a property then prefix it with a `-`.
 * `archive` Display on any archive page.
 * `postType` Display on pages with the specified post type. The parameters should be a list of post types.
 
+_I am open to adding new rule types. If you have ideas for different rules then [create an issue](https://github.com/BinaryMoon/wp-toolbelt/issues), describing what you want to do, with an example of how or why you would use it and I'll see what I can do._
+
 ## Examples
 
 * `home` Only display on the homepage.
