@@ -12,6 +12,7 @@ All of the features are designed to be as simple and flexible as possible. There
 * [Fast 404](https://github.com/BinaryMoon/wp-toolbelt/wiki/Fast-404)
 * [Featured Attachments](https://github.com/BinaryMoon/wp-toolbelt/wiki/Featured-Attachment)
 * [Heading Anchors](https://github.com/BinaryMoon/wp-toolbelt/wiki/Heading-Anchor)
+* [Infinite Scroll](https://github.com/BinaryMoon/wp-toolbelt/wiki/Infinite-Scroll)
 * [Lazy Loading](https://github.com/BinaryMoon/wp-toolbelt/wiki/Lazy-Loading)
 * [Optimization](https://github.com/BinaryMoon/wp-toolbelt/wiki/Optimization)
 * [Portfolio](https://github.com/BinaryMoon/wp-toolbelt/wiki/Portfolio)
