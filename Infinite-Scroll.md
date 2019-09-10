@@ -53,13 +53,13 @@ Remember that adding theme support alone is not enough. If the module is not ena
 
 The default styles are quite simple however there are a few small bits of CSS we can use to tweak things.
 
-### Center 'load more' button and spinner.
+### Center 'load more' button and spinner
 
 ```
 .toolbelt-infinite-scroll .toolbelt-infinite-scroll-wrapper { text-align: center; }
 ```
 
-### Change spinner colour.
+### Change spinner colour
 
 The spinner uses the currentColor by default. In most cases this means the spinner will use the text colour. If you want to edit it directly you can use the following CSS:
 
