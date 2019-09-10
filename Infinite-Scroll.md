@@ -61,7 +61,12 @@ The default styles are quite simple however there are a few small bits of CSS we
 
 The spinner uses the currentColor by default. In most cases this means the spinner will use the text colour. If you want to edit it directly you can use the following CSS:
 
-```.toolbelt-infinite-scroll .toolbelt-spinner { border-top-color: red; border-bottom-color: red; }```
+```
+.toolbelt-infinite-scroll .toolbelt-spinner {
+    border-top-color: red;
+    border-bottom-color: red; 
+}
+```
 
 ## FAQ
 
