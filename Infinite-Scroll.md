@@ -91,3 +91,7 @@ if ( is_home() ) {
     echo toolbelt_is_button();
 }
 ```
+
+### How do I make it work with Masonry?
+
+Once the posts load Toolbelt dispatches a `post-load` event which you can listen for with jQuery and then rearrange your Masonry content.
