@@ -55,7 +55,9 @@ The default styles are quite simple however there are a few small bits of CSS we
 
 ### Center 'load more' button and spinner.
 
-```.toolbelt-infinite-scroll .toolbelt-infinite-scroll-wrapper { text-align: center; }```
+```
+.toolbelt-infinite-scroll .toolbelt-infinite-scroll-wrapper { text-align: center; }
+```
 
 ### Change spinner colour.
 
@@ -66,6 +68,12 @@ The spinner uses the currentColor by default. In most cases this means the spinn
     border-top-color: red;
     border-bottom-color: red; 
 }
+```
+
+### Hide page numbers
+
+```
+.toolbelt-divider { display: none; }
 ```
 
 ## FAQ
