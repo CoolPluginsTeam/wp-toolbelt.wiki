@@ -3,7 +3,7 @@ Add infinite scroll to WordPress
 ## Rules
 
 * Only works on the blog homepage.
-* Adds a button to initiate the scroll. After the button is clicked it scrolls automatically.
+* Adds a button to initiate the scroll.
 * Displays a page number each time a new bunch of posts are loaded.
 
 ## Theme Integration
@@ -78,4 +78,8 @@ To do this you should add the following code in your index.php template directly
 
 The posts will be inserted before the button so make sure the post is inside any containing html elements.
 
-```echo toolbelt_is_button();```
+```
+if ( is_home() ) {
+    echo toolbelt_is_button();
+}
+```
