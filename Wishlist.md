@@ -1,7 +1,7 @@
 Below are a list of features I would like to or am considering adding:
 
 * Markdown block/ parser
-* Form creation block. Send email through formspree?
+* Form creation block. Send email through formspree? Or https://formstatic.dev/?
 * Privacy focused analytics (fathom analytics?)
 * Support for dynamic image resizing (like Jetpack photon). Using a 3rd party service like Imgix or Cloudinary?
 * Privacy focused advertising
