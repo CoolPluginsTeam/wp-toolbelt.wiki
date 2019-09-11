@@ -17,8 +17,8 @@ To add to a theme I would suggest creating a new template function that looks so
 
 ```
 function my_theme_breadcrumbs() {
-    if ( function_exists( 'tb_breadcrumbs' ) ) {
-        tb_breadcrumbs();
+    if ( function_exists( 'toolbelt_breadcrumbs' ) ) {
+        toolbelt_breadcrumbs();
     }
 }
 ```
