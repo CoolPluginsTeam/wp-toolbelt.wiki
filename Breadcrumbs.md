@@ -24,3 +24,23 @@ function my_theme_breadcrumbs() {
 ```
 
 This reduces the likelihood of things breaking. If Toolbelt gets deleted, or the module disabled, then no errors will appear and the site will continue to work.
+
+## Filters
+
+### toolbelt_display_breadcrumbs
+
+This filter allows you to hide the breadcrumbs on certain post or taxonomy types.
+
+By default the value is false and breadcrumbs will be displayed if appropriate. Return true to hide the breadcrumbs.
+
+For example to hide the breadcrumbs on pages, but show them everywhere else you could use:
+
+```
+function my_diplay_breadcrumbs() {
+    if ( is_page() ) {
+        return false;
+    }
+    return true;
+}
+add_filter( 'toolbelt_display_breadcrumbs', 'my_diplay_breadcrumbs' ); 
+```
