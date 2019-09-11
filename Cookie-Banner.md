@@ -8,7 +8,9 @@ If you have setup a privacy policy page in your site settings then the Cookie Ba
 
 By default the banner displays a close button to close the banner, this simply dismisses the banner. If the `toolbelt_cookies_accepted` action has functions assigned then the buttons will switch automatically to 'accept' and 'decline'.
 
-## Action: toolbelt_cookies_accepted
+## Actions
+
+## toolbelt_cookies_accepted
 
 The `toolbelt_cookies_accepted` action should contain javascript code that will be executed when the cookie banner is accepted. If the banner is not accepted it will be ignored.
 
@@ -22,7 +24,9 @@ console.log( 'cookies accepted' );
 add_action( 'toolbelt_cookies_accepted', 'my_cookies_accepted' );
 ```
 
-## Filter: toolbelt_cookie_message
+## Filters
+
+### toolbelt_cookie_message
 
 You can filter the message with the filter `toolbelt_cookie_message`.
 
@@ -33,7 +37,7 @@ function my_cookie_banner_message( $message ) {
 add_filter( 'toolbelt_cookie_message', 'my_cookie_banner_message' );
 ```
 
-## Filter: toolbelt_cookie_button_text
+## toolbelt_cookie_button_text
 
 With this filter you can change the text used on the accept, decline, and close buttons.
 
@@ -45,6 +49,16 @@ function my_cookie_button_text( $text ) {
     return $text;
 }
 add_filter( 'toolbelt_cookie_button_text', 'my_cookie_button_text' );
+```
+
+## CSS Customizations
+
+### Adjust the font size
+
+The cookie bar font size inherits the themes base font size. If this is too big/ small then it can be easily tweaked with the following CSS:
+
+```
+.toolbelt_cookie_wrapper { font-size: 18px; }
 ```
 
 ## Google Analytics Tracking
