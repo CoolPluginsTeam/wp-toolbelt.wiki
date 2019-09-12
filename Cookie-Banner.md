@@ -37,6 +37,15 @@ function my_cookie_banner_message( $message ) {
 add_filter( 'toolbelt_cookie_message', 'my_cookie_banner_message' );
 ```
 
+If you wanted to add a custom link you could use:
+
+```
+function my_cookie_banner_message( $message ) {
+    return 'My site uses cookies <a href="https://my-site.com/cookies">Read More</a>!';
+}
+add_filter( 'toolbelt_cookie_message', 'my_cookie_banner_message' );
+```
+
 ### toolbelt_cookie_button_text
 
 With this filter you can change the text used on the accept, decline, and close buttons.
