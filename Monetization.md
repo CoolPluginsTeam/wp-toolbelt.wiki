@@ -10,6 +10,8 @@ The whole thing is private. Content creators do not know who has tipped them
 
 1. Sign up for an account on Coil (more platforms will be available in the future).
 2. Enable Web Monetization in the Toolbelt settings.
-3. 'Start Creating' on Coil, and then grab your key value. Enter the key in the module settings.
-4. 
-5. Install the Coil browser plugin (for Chrome and Firefox). If this becomes a standard it will get built into your browser.
+3. 'Start Creating' on Coil, and sign up for a payment service (I used XRPTipBot) and then grab your 'payment pointer' value. Enter the pointer in the module settings.
+4. Install the Coil browser plugin (for Chrome and Firefox). If this becomes a standard it will get built into your browser.
+5. Profit!
+
+You should also consider signing up to pay other creators. You subscribe for a small amount and then the funds get distributed amongst the sites you visit.
