@@ -6,6 +6,8 @@ Over the last year a handful of privacy focused analytics companies have appeare
 
 ## Stats Providers
 
+The following stats services are supported. Rather than pick one I have left it open so that you can evaluate and select the one that's most suitable for you. They are largely the same, but they all have slightly different features, and prices.
+
 * [Fathom Analytics](https://usefathom.com/)
 * [SimpleAnalytics](https://simpleanalytics.com/)
 * Plausible - coming soon!
