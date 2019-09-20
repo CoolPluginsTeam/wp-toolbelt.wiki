@@ -4,6 +4,39 @@ Website statistics are very helpful things to use, but they are also a privacy n
 
 Over the last year a handful of privacy focused analytics companies have appeared. They are all premium businesses. It costs money to run these things, and since they don't sell your data someone needs to pay the bills. Fortunately the cost for all of them are fair and they all seem to work well. So I've added support for all of them.
 
-* Fathom Analytics
-* SimpleAnalytics
-* Plausible
+## Stats Providers
+
+* [Fathom Analytics](https://usefathom.com/)
+* [SimpleAnalytics](https://simpleanalytics.com/)
+* Plausible - coming soon!
+
+## Filters
+
+### toolbelt_stats_track
+
+Should we track the current user? We can use this filter to enable or disable the stats under different conditions.
+
+**Don't track signed in users:**
+_Note: this isn't done by default since many sites use caching plugins in which case it won't work since the tracking status may get cached. If you use a caching plugin and don't want to track logged in users then make sure caching is disabled for logged in users._
+
+```
+function my_stats_track() {
+    if ( is_user_logged_in() ) {
+        return false;
+    }
+    return true;
+}
+add_filter( 'toolbelt_stats_track', 'my_stats_track' );
+```
+
+**Don't track specific pages:**
+
+```
+function my_stats_track() {
+    if ( in_array( get_the_ID(), array( 56, 192, 201 ) ) {
+        return false;
+    }
+    return true;
+}
+add_filter( 'toolbelt_stats_track', 'my_stats_track' );
+```
