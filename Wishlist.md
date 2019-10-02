@@ -8,4 +8,5 @@ Below are a list of features I would like to or am considering adding:
 * Copy posts feature - maybe based on machete clone? https://github.com/nilovelez/machete/tree/master/inc/clone
 * Image resizing - https://wordpress.org/plugins/easy-image-optimizer/
 * Spam blocking (Akismet replacement)
+* Gravatar
 * Featured content (should support multiple content areas)
