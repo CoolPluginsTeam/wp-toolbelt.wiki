@@ -18,7 +18,7 @@ Checks a hidden key field to see if the automated key has been changed.
 
 On form submit javascript adds a new field that must exist. This has the side-effect of requiring users to have javascript enabled, however if they don't the comment will be added to the spam folder so can still be approved. Inspired by [this post from David Walsh](https://davidwalsh.name/wordpress-comment-spam), but uses a slightly different approach.
 
-## Alternatives
+## Privacy focused Alternatives
 
 The Toolbelt spam checker should be fine for most needs, but if you need something more robust then you may like:
 
