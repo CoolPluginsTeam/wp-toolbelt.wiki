@@ -25,4 +25,5 @@ All of the features are designed to be as simple and flexible as possible. There
 * [Spam Blocker](https://github.com/BinaryMoon/wp-toolbelt/wiki/Spam-Blocker)
 * [Static Social Sharing](https://github.com/BinaryMoon/wp-toolbelt/wiki/Static-Social-Sharing)
 * [Stats](https://github.com/BinaryMoon/wp-toolbelt/wiki/Stats)
+* [Testimonials](https://github.com/BinaryMoon/wp-toolbelt/wiki/Testimonials)
 * [Widget Display](https://github.com/BinaryMoon/wp-toolbelt/wiki/Widget-Display)
