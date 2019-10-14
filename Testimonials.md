@@ -2,9 +2,9 @@ Adds a Testimonials custom post type to your site.
 
 This is heavily influenced by the Jetpack Testimonial post type.
 
-## Viewing your portfolio
+## Viewing your Testimonials
 
-Your portfolio posts can be found on **sitename.com/portfolio**
+Your portfolio posts can be found on **sitename.com/testimonial**
 
 ## Switching from Jetpack Testimonials
 
