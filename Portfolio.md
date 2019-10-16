@@ -16,6 +16,10 @@ If you want to switch to Toolbelt portfolio posts, from Jetpack, then you can us
 
 There is also added a tool that lets you switch back in case you want to go back to Jetpack. It's your data to do with as you wish!
 
+## Shortcode
+
+Toolbelt includes a shortcode for displaying portfolio content.
+
 ## Devs
 
 The post type is `toolbelt-portfolio`.
