@@ -1,5 +1,7 @@
 Below are a list of features I would like to or am considering adding:
 
+_In no particular order_
+
 ## Next
 
 * Markdown block/ parser
