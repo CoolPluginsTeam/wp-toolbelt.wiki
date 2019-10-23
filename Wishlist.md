@@ -1,10 +1,19 @@
 Below are a list of features I would like to or am considering adding:
 
+## Next
+
 * Markdown block/ parser
 * Form creation block. Send email through formspree? Or https://formstatic.dev/?
-* Support for dynamic image resizing (like Jetpack photon). Using a 3rd party service like Imgix or Cloudinary?
-* Privacy focused advertising - https://contextcue.com
+* Privacy focused advertising - https://contextcue.com ?
+
+## Future
+
 * Copy posts feature - maybe based on machete clone? https://github.com/nilovelez/machete/tree/master/inc/clone
+* Featured content (should support multiple content areas). Is it necessary though?
+
+## Not sure how to do
+### but would be great!
+
+* Support for dynamic image resizing (like Jetpack photon). Using a 3rd party service like Imgix or Cloudinary?
 * Image resizing - https://wordpress.org/plugins/easy-image-optimizer/
 * Gravatar
-* Featured content (should support multiple content areas)
