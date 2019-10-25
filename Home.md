@@ -15,6 +15,7 @@ All of the features are designed to be as simple and flexible as possible. There
 * [Heading Anchors](https://github.com/BinaryMoon/wp-toolbelt/wiki/Heading-Anchor)
 * [Infinite Scroll](https://github.com/BinaryMoon/wp-toolbelt/wiki/Infinite-Scroll)
 * [Lazy Loading](https://github.com/BinaryMoon/wp-toolbelt/wiki/Lazy-Loading)
+* [Markdown](https://github.com/BinaryMoon/wp-toolbelt/wiki/Markdown)
 * [Monetization](https://github.com/BinaryMoon/wp-toolbelt/wiki/Monetization)
 * [Optimization](https://github.com/BinaryMoon/wp-toolbelt/wiki/Optimization)
 * [Portfolio](https://github.com/BinaryMoon/wp-toolbelt/wiki/Portfolio)
