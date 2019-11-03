@@ -6,6 +6,10 @@ Also adds a link, using a pound sign _#_, that links to the containing anchor.
 
 Only links the first 4 heading sizes, `h1`, `h2`, `h3` & `h4`.
 
+## Skip Headings
+
+If you don't want a heading to have an anchor added then add the class `toolbelt-skip-anchor`. Toolbelt will then skip that heading, however it will still add an id so that it can be linked. It just won't include the anchor link element.
+
 ## Filters
 
 ### toolbelt_heading_anchors_display
