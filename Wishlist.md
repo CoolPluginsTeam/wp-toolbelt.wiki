@@ -9,6 +9,7 @@ _In no particular order_
 
 ## Future
 
+* A 'table of contents block' added to the heading anchors module. This will allow the heading to be easily linked/ navigated to.
 * Copy posts feature - maybe based on machete clone? https://github.com/nilovelez/machete/tree/master/inc/clone
 * Featured content (should support multiple content areas). Is it necessary though?
 * Analytics Goal tracking
