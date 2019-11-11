@@ -15,6 +15,7 @@ _In no particular order_
 * Analytics Goal tracking
 * Tiny Analytics graph in the admin bar (waiting on api for all stats providers)
 * Gist block
+* Post series module with block to list posts from the series?
 
 ## Not sure how to do
 ### but would be great!
