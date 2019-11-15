@@ -103,4 +103,4 @@ google_analytics.onload = function() {
 add_action( 'toolbelt_cookies_accepted', 'my_cookie_script' );
 ```
 
-This script will be executed for anyone who presses the 'accept' button in the cookie banner. It will ignore anybody who does not accept the cookie banner.
+This script will be executed for anyone who presses the 'accept' button on the cookie banner, and on any subsequent page load. It will ignore anybody who does not accept the cookie banner.
