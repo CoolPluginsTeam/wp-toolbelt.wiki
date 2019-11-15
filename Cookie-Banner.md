@@ -72,11 +72,15 @@ The cookie bar font size inherits the themes base font size. If this is too big/
 
 ## Google Analytics Tracking
 
+Since Google Analytics uses identifying cookies you should not track users until they consent to be tracked. This means they need to accept the cookies, before adding Google Analytics (GA) to the page.
+
+Toolbelt has support for a callback function that executes when the cookie banner has been accepted. You can add code to this with the `toolbelt_cookies_accepted` action. This will be called dynamically and is not affected by page caching plugins.
+
 To add Google Analytics tracking that is GDPR compliant (I am not a lawyer, but I think this is ok), you should do the following.
 
 * Remove any Google Analytics plugins or scripts you are currently using.
 * Enable the Cookie Banner Module.
-* Customize the script below with your own UA id, and then add it to your theme, or a custom plugin.
+* Customize the script below with **your own UA id**, and then add it to your theme, or a custom plugin.
 
 ```
 function my_cookie_script() {
