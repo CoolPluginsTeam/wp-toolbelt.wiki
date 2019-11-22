@@ -23,4 +23,4 @@ _In no particular order_
 * Support for dynamic image resizing (like Jetpack photon). Using a 3rd party service like Imgix or Cloudinary?
 * Image resizing - https://wordpress.org/plugins/easy-image-optimizer/
 * Gravatar
-* Stripe/ Paypal subscriptions?
+* Stripe/ Paypal subscriptions? https://wptavern.com/recurring-payments-feature-launches-for-wordpress-com-and-jetpack-users
