@@ -24,3 +24,4 @@ _In no particular order_
 * Image resizing - https://wordpress.org/plugins/easy-image-optimizer/
 * Gravatar
 * Stripe/ Paypal subscriptions? https://wptavern.com/recurring-payments-feature-launches-for-wordpress-com-and-jetpack-users
+* Automatically display cookie banner if cookies are detected - https://github.com/BinaryMoon/wp-toolbelt/issues/71
