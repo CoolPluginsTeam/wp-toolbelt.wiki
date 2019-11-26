@@ -3,6 +3,24 @@ Toolbelt adds a simple cookie banner to your site.
 This will show for visitors until they press the small cross dismissing the banner. It will then use a cookie that lasts for 365 days to hide the banner.
 
 If you have setup a privacy policy page in your site settings then the Cookie Banner module will link to it.
+ 
+## GDPR
+
+The point of the basic cookie banner is to make your site compliant with the EU cookie law. However over the years this law has been refined and largely replaced by GDPR. As such, to make your site fully compliant, you will need to add full support for tracking cookies.
+
+In a ruling on [October 1st 2019 the Court of Justice of the European Union](https://curia.europa.eu/jcms/upload/docs/application/pdf/2019-10/cp190125en.pdf) said:
+
+> consent must be specific so that the fact that a user selects the button to participate in a promotional lottery is not sufficient for it to be concluded that the user validly gave his or her consent to the storage of cookies.
+
+There's more information below on how to add full support for the GDPR. I also included an example showing how to use [Google Analytics](#google-analytics-tracking).
+
+## GDPR Recommendations
+
+I am not a lawyer. The following are things I would suggest will make your site compliant but if you're not sure it's best to get advice from someone who understands these things better.
+
+* Do not store cookies for user data without explicit consent.
+* Minimise services that make use of cookies.
+* Use a [GDPR compliant Analytics/ Stats](https://github.com/BinaryMoon/wp-toolbelt/wiki/Stats) service.
 
 ## Close, Accept, Decline
 
@@ -13,6 +31,8 @@ By default the banner displays a close button to close the banner, this simply d
 ### toolbelt_cookies_accepted
 
 The `toolbelt_cookies_accepted` action should contain javascript code that will be executed when the cookie banner is accepted. If the banner is not accepted it will be ignored.
+
+**Note:** To be fully compliant with the GDPR you will need to make sure _ALL_ scripts that set cookies are loaded/ executed through this function. If you set cookies without user consent then you may be in breach of the law.
 
 ```
 function my_cookies_accepted() {
