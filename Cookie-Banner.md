@@ -16,7 +16,7 @@ There's more information below on how to add full support for the GDPR. I also i
 
 ## GDPR Recommendations
 
-I am not a lawyer. The following are things I would suggest will make your site compliant but if you're not sure it's best to get advice from someone who understands these things better.
+I am not a lawyer. The following are things I would suggest will make your site compliant but if you're not sure it's best to get advice from someone who understands these things properly.
 
 * Do not store cookies for user data without explicit consent.
 * Minimise services that make use of cookies.
