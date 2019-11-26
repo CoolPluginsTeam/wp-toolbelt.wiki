@@ -4,7 +4,6 @@ _In no particular order_
 
 ## Next
 
-* Form creation block. Send email through formspree? Or https://formstatic.dev/?
 * Privacy focused advertising - https://contextcue.com ?
 
 ## Future
