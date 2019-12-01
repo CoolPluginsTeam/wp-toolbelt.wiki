@@ -29,6 +29,7 @@ All of the features are designed to be as simple and flexible as possible. There
 * [Stats](https://github.com/BinaryMoon/wp-toolbelt/wiki/Stats)
 * [Testimonials](https://github.com/BinaryMoon/wp-toolbelt/wiki/Testimonials)
 * [Widget Display](https://github.com/BinaryMoon/wp-toolbelt/wiki/Widget-Display)
+* [Typographic Widows](https://github.com/BinaryMoon/wp-toolbelt/wiki/Widows)
 
 To see what I have planned, check out the [Wishlist](https://github.com/BinaryMoon/wp-toolbelt/wiki/Wishlist).
 
