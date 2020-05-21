@@ -53,6 +53,16 @@ function my_display_social_sharing() {
 add_filter( 'toolbelt_display_social_sharing', 'my_display_social_sharing' );
 ```
 
+## Hide Buttons
+
+The easiest way to hide social networks is to use some custom css added to the 'additional css' section of the customizer.
+
+The following example will hide the Pinterest link.
+
+```
+.toolbelt-social-share .toolbelt_pinterest { display: none; }
+```
+
 ## Networks
 
 By default the plugin adds support for Facebook, Twitter, LinkedIn, Whatsapp, and Pinterest.
