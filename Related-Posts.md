@@ -38,7 +38,7 @@ Use this to stop related posts from being added to the end of the_content. You c
 add_filter( 'toolbelt_related_posts', '__return_false' );
 // Add this to your theme files and then call my_related_posts() in your theme.
 function my_related_posts() {
-    if (function_exists( 'toolbelt_related_posts_get'){
+    if ( function_exists( 'toolbelt_related_posts_get' ) ) {
         echo toolbelt_related_posts_get();
     }
 }
