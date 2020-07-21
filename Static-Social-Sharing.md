@@ -53,6 +53,23 @@ function my_display_social_sharing() {
 add_filter( 'toolbelt_display_social_sharing', 'my_display_social_sharing' );
 ```
 
+## Filter: toolbelt_social_networks
+
+Filter the social networks that are displayed. This is a 1 dimensional array.
+
+The following example changes the social networks so that only Twitter, Facebook, and Email buttons are displayed.
+
+```
+function my_social_networks( $networks ) {
+    return array(
+        'twitter',
+        'facebook',
+        'email'
+    );
+}
+add_filter( 'toolbelt_social_networks', 'my_social_networks' );
+``` 
+
 ## Hide Buttons
 
 The easiest way to hide social networks is to use some custom css added to the 'additional css' section of the customizer.
@@ -63,6 +80,8 @@ The following example will hide the Pinterest link.
 .toolbelt-social-share .toolbelt_pinterest { display: none; }
 ```
 
+**Note:** If you are comfortable with programming then using the new `toolbelt_social_networks` filter is the better option.
+
 ## Networks
 
-By default the plugin adds support for Facebook, Twitter, LinkedIn, Whatsapp, and Pinterest.
+By default the plugin adds support for Facebook, Twitter, LinkedIn, Whatsapp, Pinterest, Pocket, Wallabag, Reddit, and Email.
