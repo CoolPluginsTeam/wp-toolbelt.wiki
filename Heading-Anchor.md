@@ -16,7 +16,7 @@ If you don't want a heading to have an anchor added then add the class `toolbelt
 
 Disable the heading anchors on certain pages:
 
-```
+```php
 function my_disable_heading_anchors() {
     // Hide on the posts with the specified ids.
     if ( in_array( get_the_ID(), array( 15, 18, 24 ) ) ) {
