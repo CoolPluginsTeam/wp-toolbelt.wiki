@@ -55,7 +55,7 @@ Toolbelt uses a generated nonce to allow inline scripts and styles to function. 
 
 To add support you will need to output a nonce parameter with the value `TOOLBELT_NONCE`. In PHP this would look like:
 
-```
+```php
 <style nonce="<?php echo esc_attr( TOOLBELT_NONCE ); ?>">
 // Styles here.
 </style>
