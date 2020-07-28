@@ -21,7 +21,7 @@ Should we track the current user? We can use this filter to enable or disable th
 **Don't track signed in users:**
 _Note: this isn't done by default since many sites use caching plugins in which case it won't work since the tracking status may get cached. If you use a caching plugin and don't want to track logged in users then make sure caching is disabled for logged in users._
 
-```
+```php
 function my_stats_track() {
     if ( is_user_logged_in() ) {
         return false;
@@ -33,7 +33,7 @@ add_filter( 'toolbelt_stats_track', 'my_stats_track' );
 
 **Don't track specific pages:**
 
-```
+```php
 function my_stats_track() {
     if ( in_array( get_the_ID(), array( 56, 192, 201 ) ) {
         return false;
