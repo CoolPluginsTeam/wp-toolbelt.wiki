@@ -2,6 +2,10 @@ This module adds _Content Security Policy_ headers into your site's responses. C
 
 Depending on what options you configure, this can help prevent malicious files or scripts that have been uploaded by users from executing XSS attacks and more.
 
+# Usage Warning
+
+This module is designed to make your website more secure. It stops arbitrary code from being added to your website. However it may also break plugins and themes. If plugins or themes use inline scripts or styles, then they may stop functioning. Developers will need to add support for Toolbelts implementation of CSP for the functionality to work.
+
 ## What does it look like?
 
 A typical (restrictive) CSP would look like this:
@@ -43,6 +47,17 @@ function my_csp_policy() {
 }
 
 add_filter('toolbelt_csp_policy', 'my_csp_policy');
+```
+
+## Theme and Plugin support.
+
+Toolbelt uses a generated nonce to allow inline scripts and styles to function. Content linked to external files on the same domain will continue to function.
+
+To add support you will need to output a nonce parameter with the value TOOLBELT_NONCE. In PHP this would look like:
+
+```
+<style nonce="<?php echo esc_attr( TOOLBELT_NONCE ); ?>">
+</style>
 ```
 
 ## Why Arrays? CSP is a String!
