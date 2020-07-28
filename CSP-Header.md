@@ -23,13 +23,13 @@ By default, the Toolbelt CSP module configures a permissive CSP that mirrors the
 Once you have a configuration you are comfortable implementing, you can apply a WordPress filter to `toolbelt_csp_policy`. Like so:
 
 ```php
-function my_csp_policy() {
+function my_csp_policy( $filter ) {
     return array(
-        'report-only' => TRUE,
+        'report-only' => false,
         'default-src' => "'self'",
         'img-src' => array(
             "'self'",
-            'some.cdnprovider.tld'        
+            'some.cdnprovider.tld'
         ),
         'style-src' => array(
             "'self'",
