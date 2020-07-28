@@ -8,7 +8,7 @@ For the plugin as a whole, there are also additional settings that can be applie
 
 If the `TOOLBELT_DISABLE_ADMIN` define is defined then the plugin admin will not be displayed.
 
-```
+```php
 define( 'TOOLBELT_DISABLE_ADMIN', true );
 ```
 
@@ -18,7 +18,7 @@ By default Toolbelt stores options in a single database entry. However this can 
 
 The filter allows you to send back a list of the active modules. If anything other than `null` is returned the database options will be ignored entirely.
 
-```
+```php
 function my_toolbelt_options() {
     return array(
         'social-menu' => 'on',
