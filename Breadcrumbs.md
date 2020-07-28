@@ -15,7 +15,7 @@ In addition, by having a setting; themes that add support for breadcrumbs can st
 
 To add to a theme I would suggest creating a new template function that looks something like:
 
-```
+```php
 function my_theme_breadcrumbs() {
     if ( function_exists( 'toolbelt_breadcrumbs' ) ) {
         toolbelt_breadcrumbs();
@@ -35,7 +35,7 @@ By default the value is false and breadcrumbs will be displayed if appropriate. 
 
 For example to hide the breadcrumbs on pages, but show them everywhere else you could use:
 
-```
+```php
 function my_diplay_breadcrumbs() {
     if ( is_page() ) {
         return false;
