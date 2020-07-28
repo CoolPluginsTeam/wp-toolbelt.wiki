@@ -34,7 +34,7 @@ The `toolbelt_cookies_accepted` action should contain javascript code that will 
 
 **Note:** To be fully compliant with the GDPR you will need to make sure _ALL_ scripts that set cookies are loaded/ executed through this function. If you set cookies without user consent then you may be in breach of the law.
 
-```
+```php
 function my_cookies_accepted() {
 // Output javascript. The script tags will be added through the plugin so don't add them.
 ?>
@@ -50,7 +50,7 @@ add_action( 'toolbelt_cookies_accepted', 'my_cookies_accepted' );
 
 You can filter the message with the filter `toolbelt_cookie_message`.
 
-```
+```php
 function my_cookie_banner_message( $message ) {
     return 'My site uses cookies!';
 }
@@ -59,7 +59,7 @@ add_filter( 'toolbelt_cookie_message', 'my_cookie_banner_message' );
 
 If you wanted to add a custom link you could use:
 
-```
+```php
 function my_cookie_banner_message( $message ) {
     return 'My site uses cookies <a href="https://my-site.com/cookies">Read More</a>!';
 }
@@ -70,7 +70,7 @@ add_filter( 'toolbelt_cookie_message', 'my_cookie_banner_message' );
 
 With this filter you can change the text used on the accept, decline, and close buttons.
 
-```
+```php
 function my_cookie_button_text( $text ) {
     $text['accept'] = 'Yes please';
     $text['decline'] = 'Nope';
@@ -86,7 +86,7 @@ add_filter( 'toolbelt_cookie_button_text', 'my_cookie_button_text' );
 
 The cookie bar font size inherits the themes base font size. If this is too big/ small then it can be easily tweaked with the following CSS:
 
-```
+```css
 .toolbelt_cookie_wrapper { font-size: 18px; }
 ```
 
@@ -102,7 +102,7 @@ To add Google Analytics tracking that is GDPR compliant (I am not a lawyer, but 
 * Enable the Cookie Banner Module.
 * Customize the script below with **your own UA id**, and then add it to your theme, or a custom plugin.
 
-```
+```php
 function my_cookie_script() {
 ?>
 window.dataLayer = window.dataLayer || [];
