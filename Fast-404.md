@@ -6,7 +6,7 @@ An example of when this might be bad, would be if an image is deleted but still 
 
 The list of files currently blocked includes:
 
-```
+```php
 	$bad_file_types = array(
 		'css',
 		'txt',
