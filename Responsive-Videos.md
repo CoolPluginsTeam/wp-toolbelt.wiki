@@ -6,6 +6,6 @@ If your theme supports _responsive-embeds_ and you use a responsive block then t
 
 If you want to wrap video content outside of the loop then you can call the `toolbelt_responsive_video_embed_html` function.
 
-```
+```php
 echo toolbelt_responsive_video_embed_html( $video_html );
 ```
