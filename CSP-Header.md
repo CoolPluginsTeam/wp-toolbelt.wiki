@@ -53,10 +53,11 @@ add_filter('toolbelt_csp_policy', 'my_csp_policy');
 
 Toolbelt uses a generated nonce to allow inline scripts and styles to function. Content linked to external files on the same domain will continue to function.
 
-To add support you will need to output a nonce parameter with the value TOOLBELT_NONCE. In PHP this would look like:
+To add support you will need to output a nonce parameter with the value `TOOLBELT_NONCE`. In PHP this would look like:
 
 ```
 <style nonce="<?php echo esc_attr( TOOLBELT_NONCE ); ?>">
+// Styles here.
 </style>
 ```
 
