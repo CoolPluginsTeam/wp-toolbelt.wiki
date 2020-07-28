@@ -2,7 +2,7 @@ Display footnotes at the bottom of a page.
 
 Add footnotes by wrapping the note in double parentheses.
 
-```
+```md
 This is some text ((This will be a footnote))
 ```
 
