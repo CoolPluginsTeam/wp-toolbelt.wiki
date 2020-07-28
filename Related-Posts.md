@@ -12,7 +12,7 @@ Change how many related posts are displayed.
 
 By default 2 posts are displayed.
 
-```
+```php
 function my_toolbelt_related_posts_count() {
     return 4;
 }
@@ -23,7 +23,7 @@ add_filter( 'toolbelt_related_posts_count', 'my_toolbelt_related_posts_count' );
 
 The thumbnail size to use for the featured images. By default the medium image size is used.
 
-```
+```php
 function my_toolbelt_related_posts_thumbnail_size() {
     return 'some-image-size-handle';
 }
@@ -34,7 +34,7 @@ add_filter( 'toolbelt_related_posts_thumbnail_size', 'my_toolbelt_related_posts_
 
 Use this to stop related posts from being added to the end of the_content. You can then echo the `toolbelt_related_posts_get` function to output related posts wherever you like.
 
-```
+```php
 add_filter( 'toolbelt_related_posts', '__return_false' );
 // Add this to your theme files and then call my_related_posts() in your theme.
 function my_related_posts() {
@@ -50,7 +50,7 @@ Add a custom post type to the list of post types that can display related posts.
 
 For this to work we need to know the registered post type, and the related taxonomy that should be used for filtering the posts.
 
-```
+```php
 function my_related_posts_type( $types ) {
 	$types['post_type'] = 'post_taxonomy';
 	return $types;
