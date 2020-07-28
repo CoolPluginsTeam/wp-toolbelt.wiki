@@ -16,7 +16,7 @@ To add support to your theme you should:
 
 ### 1. Add theme support
 
-```
+```php
 function my_infinite_scroll_support() {
     add_theme_support(
         'infinite-scroll',
@@ -35,7 +35,7 @@ For the infinite scroll to render properly it needs a render function. In the ex
 
 If the render parameter is not included then it will try to use the same format as shown below. An external callback is used so that you can reuse your theme template parts, and place them wherever you need.
 
-```
+```php
 function my_infinite_scroll_render() {
     while ( have_posts() ) {
         the_post();
@@ -55,7 +55,7 @@ The default styles are quite simple however there are a few small bits of CSS we
 
 ### Center 'load more' button and spinner
 
-```
+```css
 .toolbelt-infinite-scroll .toolbelt-infinite-scroll-wrapper { text-align: center; }
 ```
 
@@ -63,7 +63,7 @@ The default styles are quite simple however there are a few small bits of CSS we
 
 The spinner uses the currentColor by default. In most cases this means the spinner will use the text colour. If you want to edit it directly you can use the following CSS:
 
-```
+```css
 .toolbelt-infinite-scroll .toolbelt-spinner {
     border-top-color: red;
     border-bottom-color: red; 
@@ -72,7 +72,7 @@ The spinner uses the currentColor by default. In most cases this means the spinn
 
 ### Hide page numbers
 
-```
+```css
 .toolbelt-divider { display: none; }
 ```
 
@@ -86,7 +86,7 @@ To do this you should add the following code in your index.php template directly
 
 The posts will be inserted before the button so make sure the post is inside any containing html elements.
 
-```
+```php
 if ( is_home() ) {
     echo toolbelt_is_button();
 }
