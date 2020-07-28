@@ -8,7 +8,7 @@ There's two ways to disable Toolbelt module css. You can either disable ALL css 
 
 To disable the CSS globally add the following constant in your plugin or theme.
 
-```
+```php
 define( 'TOOLBELT_DISABLE_STYLES', true );
 ```
 
@@ -21,7 +21,7 @@ The [MODULE] parameter should be replaced with the module slug. The slug is the 
 
 For example:
 
-```
+```php
 add_filter( 'toolbelt_hide_cookie-banner_styles', '__return_false' );
 ```
 
@@ -31,7 +31,7 @@ To make it easier to edit Toolbelt css I have added a css custom property that c
 
 ### Edit with a PHP filter
 
-```
+```php
 function my_css_properties( $properties ) {
     $properties['toolbelt-spacing'] = '10px';
     return $properties;
@@ -43,7 +43,7 @@ add_filter( 'toolbelt_css_properties', 'my_css_properties' );
 
 The plugin adds the value to the `:root` element so if we add a new property to the body then we will definitely override it.
 
-```
+```css
 body {
 --toolbelt-spacing: 10px;
 }
