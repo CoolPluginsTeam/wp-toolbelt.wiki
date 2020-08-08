@@ -14,6 +14,8 @@ The following stats services are supported. Rather than pick one I have left it 
 * [SimpleAnalytics](https://simpleanalytics.com/)
 * [Plausible](https://plausible.io/)
 
+_Personally I use Fathom. If you [use this link to try Fathom](https://usefathom.com/ref/FEJXTW) you will save $10 off the first month (there's a free trial)._
+
 ## Filters
 
 ### toolbelt_stats_track
