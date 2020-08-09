@@ -42,5 +42,19 @@ function my_diplay_breadcrumbs() {
     }
     return true;
 }
-add_filter( 'toolbelt_display_breadcrumbs', 'my_diplay_breadcrumbs' ); 
+add_filter( 'toolbelt_display_breadcrumbs', 'my_diplay_breadcrumbs' );
+```
+
+### toolbelt_breacrumb_css_class
+
+Filter the css classes that wrap the breadcrumbs.
+
+```php
+function my_breadcrumb_css_class( $classes ) {
+    if ( is_page() ) {
+        $classes[] = 'paged-breadcrumbs';
+    }
+    return $classes;
+}
+add_filter( 'toolbelt_breacrumb_css_class', 'my_breadcrumb_css_class' );
 ```
