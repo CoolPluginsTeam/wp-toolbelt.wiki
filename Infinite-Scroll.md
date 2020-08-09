@@ -19,7 +19,7 @@ To add support to your theme you should:
 ```php
 function my_infinite_scroll_support() {
     add_theme_support(
-        'infinite-scroll',
+        'toolbelt-infinite-scroll',
         array(
             'render' => 'my_infinite_scroll_render',
         )
@@ -66,7 +66,7 @@ The spinner uses the currentColor by default. In most cases this means the spinn
 ```css
 .toolbelt-infinite-scroll .toolbelt-spinner {
     border-top-color: red;
-    border-bottom-color: red; 
+    border-bottom-color: red;
 }
 ```
 
