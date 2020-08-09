@@ -23,7 +23,7 @@ By default, the Toolbelt CSP module configures a permissive CSP that mirrors the
 Once you have a configuration you are comfortable implementing, you can apply a WordPress filter to `toolbelt_csp_policy`. Like so:
 
 ```php
-function my_csp_policy( $filter ) {
+function my_csp_policy( $settings ) {
     return array(
         'report-only' => false,
         'default-src' => "'self'",
@@ -46,7 +46,7 @@ function my_csp_policy( $filter ) {
     );
 }
 
-add_filter('toolbelt_csp_policy', 'my_csp_policy');
+add_filter( 'toolbelt_csp_policy', 'my_csp_policy' );
 ```
 
 ## Theme and Plugin support.
@@ -59,6 +59,18 @@ To add support you will need to output a nonce parameter with the value `TOOLBEL
 <style nonce="<?php echo esc_attr( TOOLBELT_NONCE ); ?>">
 // Styles here.
 </style>
+```
+
+## Add support for Google Fonts
+
+By default styles can be loaded from external domains, however fonts can not. So adding the following filter will add support for the Google fonts cdn.
+
+```php
+function my_csp_google_fonts( $settings ) {
+	$settings['font-src'][] = 'https://fonts.gstatic.com';
+	return $settings;
+}
+add_filter( 'toolbelt_csp_policy', 'my_csp_google_fonts' );
 ```
 
 ## Why Arrays? CSP is a String!
