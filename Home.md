@@ -7,6 +7,7 @@ All of the features are designed to be as simple and flexible as possible. There
 ## Features
 
 * [Admin Tweaks](https://github.com/BinaryMoon/wp-toolbelt/wiki/Admin-Tweaks)
+* [Avatars](https://github.com/BinaryMoon/wp-toolbelt/wiki/Avatars)
 * [Breadcrumbs](https://github.com/BinaryMoon/wp-toolbelt/wiki/Breadcrumbs)
 * [Contact Form](https://github.com/BinaryMoon/wp-toolbelt/wiki/Contact-Form)
 * [Cookie Banner](https://github.com/BinaryMoon/wp-toolbelt/wiki/Cookie-Banner)
