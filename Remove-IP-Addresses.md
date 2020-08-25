@@ -1,0 +1,1 @@
+This is a very simple module that replaces user IP addresses with _127.0.0.1_. This is purely for privacy. If you don't want to respect your users privacy then there's no need to store their IP address.
