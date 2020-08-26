@@ -16,6 +16,10 @@ Finally, every time you load an image it slows down your site a little. Loading 
 
 You can see the generated avatars in action on my website - [Binary Moon](https://www.binarymoon.co.uk/2015/10/my-experience-submitting-a-free-theme-to-wordpress-org/#comments).
 
+## Local Avatars
+
+If you want local avatars for registered users then you can use the [Simple Local Avatars](https://wordpress.org/plugins/simple-local-avatars/) plugin.
+
 ## Theme Support
 
 Since the avatars are displayed as canvases, themes may need to ensure the code sizes the canvases appropriately. This can generally be done with some custom css.
