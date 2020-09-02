@@ -1,0 +1,1 @@
+Display posts in columns. It's a bit like the columns block but has a more consistent layout.
