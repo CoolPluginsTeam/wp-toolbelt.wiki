@@ -10,10 +10,7 @@ _In no particular order_
 
 * A 'table of contents block' added to the heading anchors module. This will allow the heading to be easily linked/ navigated to.
 * Copy posts feature - maybe based on machete clone? https://github.com/nilovelez/machete/tree/master/inc/clone
-* Featured content (should support multiple content areas). Is it necessary though?
-* Analytics Goal tracking
 * Tiny Analytics graph in the admin bar (waiting on api for all stats providers)
-* Gist block
 * Post series module with block to list posts from the series?
 * Review written text: https://cnpmjs.org/package/alex
 
