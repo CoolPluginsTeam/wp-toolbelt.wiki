@@ -36,5 +36,9 @@ All of the features are designed to be as simple and flexible as possible. There
 * [Typographic Widows](https://github.com/BinaryMoon/wp-toolbelt/wiki/Typographic-Widows)
 * [Widget Display](https://github.com/BinaryMoon/wp-toolbelt/wiki/Widget-Display)
 
+## Functionality
+
+* [CSS Custom Properties](https://github.com/BinaryMoon/wp-toolbelt/wiki/CSS-Custom-Properties)
+
 To see what I have planned, check out the [Wishlist](https://github.com/BinaryMoon/wp-toolbelt/wiki/Wishlist).
 
