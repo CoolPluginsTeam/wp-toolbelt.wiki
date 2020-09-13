@@ -14,3 +14,9 @@ I tried to keep the colours quite simple and minimal so that they will work ever
 * `toolbelt-color-dark` black.
 * `toolbelt-color-mid` grey.
 * `toolbelt-color-light` white.
+
+## Editing the values
+
+If you want to edit the values with PHP then you can use the `toolbelt_css_properties` filter. You will be given an array of key > value pairs. The key is the property name, and the value is the property value.
+
+You can also edit the CSS custom properties with CSS. It all comes down to personal preference. You can [read more on how to use and edit CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/--*).
