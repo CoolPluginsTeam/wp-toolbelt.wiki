@@ -15,6 +15,11 @@ I tried to keep the colours quite simple and minimal so that they will work ever
 * `toolbelt-color-mid` grey.
 * `toolbelt-color-light` white.
 
+### Borders
+
+* `toolbelt-border-width` 0.25rem.
+* `toolbelt-border-radius` 0.1rem.
+
 ## Editing the values
 
 If you want to edit the values with PHP then you can use the `toolbelt_css_properties` filter. You will be given an array of key > value pairs. The key is the property name, and the value is the property value.
