@@ -4,6 +4,12 @@ The related posts will be selected randomly from posts in the same categories as
 
 Related posts with images are given priority, since they look nicer :)
 
+## Block
+
+The Related Posts module includes a block. This is primarily added to be used in Full Site Editing functionality that's coming in the future.
+
+If the block is used then the default behaviour of adding related posts to the end of the post content will be disabled.
+
 ## Filters
 
 ### toolbelt_related_posts_count
