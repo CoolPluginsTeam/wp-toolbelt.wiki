@@ -22,6 +22,7 @@ All of the features are designed to be as simple and flexible as possible. There
 * [Layout Grid](https://github.com/BinaryMoon/wp-toolbelt/wiki/Layout-Grid)
 * [Markdown](https://github.com/BinaryMoon/wp-toolbelt/wiki/Markdown)
 * [Monetization](https://github.com/BinaryMoon/wp-toolbelt/wiki/Monetization)
+* [OEmbed](https://github.com/BinaryMoon/wp-toolbelt/wiki/OEmbed)
 * [Optimization](https://github.com/BinaryMoon/wp-toolbelt/wiki/Optimization)
 * [Portfolio](https://github.com/BinaryMoon/wp-toolbelt/wiki/Portfolio)
 * [Random Redirection](https://github.com/BinaryMoon/wp-toolbelt/wiki/Random-Redirect)
