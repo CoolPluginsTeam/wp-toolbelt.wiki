@@ -29,6 +29,7 @@ All of the features are designed to be as simple and flexible as possible. There
 * [Related Posts](https://github.com/BinaryMoon/wp-toolbelt/wiki/Related-Posts)
 * [Responsive Videos](https://github.com/BinaryMoon/wp-toolbelt/wiki/Responsive-Videos)
 * [Search Redirect](https://github.com/BinaryMoon/wp-toolbelt/wiki/Search-Redirect)
+* [Sitemap](https://github.com/BinaryMoon/wp-toolbelt/wiki/Simple-Sitemap)
 * [Slider](https://github.com/BinaryMoon/wp-toolbelt/wiki/Simple-Slider)
 * [Social Menu](https://github.com/BinaryMoon/wp-toolbelt/wiki/Social-Menu)
 * [Spam Blocker](https://github.com/BinaryMoon/wp-toolbelt/wiki/Spam-Blocker)
