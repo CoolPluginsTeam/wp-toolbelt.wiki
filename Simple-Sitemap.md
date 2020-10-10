@@ -1,0 +1,1 @@
+Toolbelt includes a Simple Sitemap block. The block allows you to display Categories, Pages and Posts. By default they display in this order, but if you wish you could show one of the types and use multiple blocks to display the others.
