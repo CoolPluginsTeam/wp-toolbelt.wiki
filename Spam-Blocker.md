@@ -20,6 +20,13 @@ Checks a hidden key field to see if the automated key has been changed.
 
 On form submit javascript adds a new field that must exist. This has the side-effect of requiring users to have javascript enabled, however if they don't the comment will be added to the spam folder so can still be approved. Inspired by [this post from David Walsh](https://davidwalsh.name/wordpress-comment-spam), but uses a slightly different approach.
 
+## Reporting spam
+
+In my experience this spam blocker stops roughly 95% of spam comments. I'd say this is a pretty good rate considering it doesn't use a third party learning algorithm. If you get any repeated spam comments then you can do one of two things to improve the rate.
+
+1. Report the spam message on the [WordPress comment blacklist](https://github.com/splorp/wordpress-comment-blacklist) project. Once merged the list will automatically update on your site.
+1. Add a keyword (I like to block spammy urls and email addresses) in the _Settings > Discussion > Disallowed Comment Keys_ section of the WordPress admin.
+
 ## Privacy focused Alternatives
 
 The Toolbelt spam checker should be fine for most needs, but if you need something more robust then you may like:
