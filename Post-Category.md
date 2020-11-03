@@ -1,0 +1,3 @@
+The Post Category module is designed for magazine style sites to display recent content from selected categories.
+
+The block works best when used in columns, however it can be used anywhere. It has a selection of layouts so that you can decide how you want the content to be displayed. It also allows you to layout the first post in the category list in a different way. This makes it easy to create visual interest in your magazine homepage.
