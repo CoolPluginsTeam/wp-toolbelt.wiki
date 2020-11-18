@@ -30,4 +30,4 @@ The list of files currently blocked includes:
 
 ## Redirect Filter
 
-This module supports redirecting files to a different location through the use of the `toolbelt_404_redirect` filter. This filter works in exactly the same way as the one used in the Search Redirect module, and the [documentation there explains how to use it](https://github.com/BinaryMoon/wp-toolbelt/wiki/Search-Redirect/_edit#third-party-sites).
+This module supports redirecting files to a different location through the use of the `toolbelt_404_redirect` filter. This filter works in exactly the same way as the one used in the Search Redirect module, and the [documentation there explains how to use it](https://github.com/BinaryMoon/wp-toolbelt/wiki/Search-Redirect#third-party-sites).
