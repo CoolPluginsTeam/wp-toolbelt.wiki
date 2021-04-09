@@ -12,6 +12,16 @@ Also relying on a third party can be risky. If the service closes, or breaks, or
 
 Finally, every time you load an image it slows down your site a little. Loading an image from a third party website slows it even more. Gravatar is highly optimised, but it's still potential problem. By shifting the avatar generation to the browser the download speed issues are eliminated. Toolbelt avatars are fast!
 
+## Shortcode
+
+There is a shortcode for displaying users avatars. There is no block for this, so you will need to use the shortcode block and enter the shortcode itself.
+
+```
+[toolbelt-avatar email="name@email.com"]
+```
+
+This shortcode could be used on an about page, or company page, to show what avatars specific people from the website have.
+
 ## In Use
 
 You can see the generated avatars in action on my website - [Binary Moon](https://www.binarymoon.co.uk/2015/10/my-experience-submitting-a-free-theme-to-wordpress-org/#comments).
