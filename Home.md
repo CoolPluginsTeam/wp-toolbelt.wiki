@@ -38,6 +38,7 @@ All of the features are designed to be as simple and flexible as possible. There
 * [Social Menu](https://github.com/BinaryMoon/wp-toolbelt/wiki/Social-Menu) - Replace social links with icons in navigation blocks.
 * [Spam Blocker](https://github.com/BinaryMoon/wp-toolbelt/wiki/Spam-Blocker) - Privacy focused spam blocker.
 * [Static Social Sharing](https://github.com/BinaryMoon/wp-toolbelt/wiki/Static-Social-Sharing) - Link to social sharing pages, and don't load social network content on your site.
+* [Star Ratings](https://github.com/BinaryMoon/wp-toolbelt/wiki/Star-Ratings) - Star Ratings block.
 * [Stats](https://github.com/BinaryMoon/wp-toolbelt/wiki/Stats) - Enable privacy focused analytics providers like Fathom.
 * [Testimonials](https://github.com/BinaryMoon/wp-toolbelt/wiki/Testimonials) - Testimonials Custom post types and blocks.
 * [Tidy Notifications](https://github.com/BinaryMoon/wp-toolbelt/wiki/Tidy-Notifications) - Move plugin and theme notifications to a sidebar.
