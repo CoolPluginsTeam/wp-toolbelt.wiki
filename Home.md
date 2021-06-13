@@ -40,6 +40,7 @@ All of the features are designed to be as simple and flexible as possible. There
 * [Static Social Sharing](https://github.com/BinaryMoon/wp-toolbelt/wiki/Static-Social-Sharing) - Link to social sharing pages, and don't load social network content on your site.
 * [Stats](https://github.com/BinaryMoon/wp-toolbelt/wiki/Stats) - Enable privacy focused analytics providers like Fathom.
 * [Testimonials](https://github.com/BinaryMoon/wp-toolbelt/wiki/Testimonials) - Testimonials Custom post types and blocks.
+* [Tidy Notifications](https://github.com/BinaryMoon/wp-toolnelt/wiki/Tidy-Notifications) - Move plugin and theme notifications to a sidebar.
 * [Typographic Widows](https://github.com/BinaryMoon/wp-toolbelt/wiki/Typographic-Widows) - Remove widows in post titles.
 * [Widget Display](https://github.com/BinaryMoon/wp-toolbelt/wiki/Widget-Display) - Set rules for widget visibility.
 
