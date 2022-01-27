@@ -1,0 +1,1 @@
+With WordPress 5.9 the customizer has been deprecated for block themes. Most of the customizer features have been replaced by the block editor, however the Additional CSS feature is still very useful and this allows you to keep using it.
