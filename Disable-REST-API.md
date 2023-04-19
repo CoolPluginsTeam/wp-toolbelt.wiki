@@ -1,0 +1,1 @@
+Disables the REST API from public use. Will still be usable by authenticated users.
